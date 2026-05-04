@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.exe
+*.dll
+*.user
+*.log
+.DS_Store
